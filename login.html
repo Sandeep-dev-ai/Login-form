@@ -1,0 +1,116 @@
+<html>
+  <head>
+    <style>
+      .outer{
+        width: 1350px;
+        height: 800px;
+        margin: 0px auto;
+        padding: 25px 100px;
+        box-sizing: border-box;
+        background: #EDF5FB;
+      }
+      #inner{
+        width: 1100px;
+        height: 600px;
+        background:radial-gradient(circle at 10% 100%,#6C79FC,#78C0FB,#B2AAFE,#B4ABFC,#C7DEF6,#CBE6F6);
+        padding: 15px 25px;
+       
+        
+      }
+      #form{
+        width: 500px;
+        height: 500px;
+        background:white;
+        text-align: center;
+        border-radius: 15px;
+        padding: 20px 50px;
+        box-sizing: border-box;
+        margin: 0px auto;
+      }
+      form{
+        text-align:left;
+      }
+      a{
+        text-decoration: none;
+        
+      }
+      .t{
+        width:400px ;
+        height: 40px;
+        color: gray;
+        border: none;
+        padding-left:10px ;
+        margin-top:10;
+        margin-bottom: 15px;
+        box-shadow: 0px 0px 1px gray;
+        border-radius: 5px;
+      }
+      #btn{
+        background-color: #6375F2;
+        color: white;
+        font-weight: bold;
+        margin-top: 25px ;
+      }
+      button{
+      color:black; 
+      line-height:25px;
+      background: white;
+      font-weight: bold;
+      position: relative;
+      }
+      .top{
+        width: 1150px;
+        height: 100px;
+      }
+      .ta{
+        width: 525px;
+        height: 100px;
+        float: left;
+      }
+      #r{
+        padding-top: 25px;
+        padding-left: 200px;
+        box-sizing: border-box;
+        color: gray;
+      }
+      img{
+        width: 20px;
+        height: 20px;
+        margin-right: 5px;
+      }
+
+    </style>
+  </head>
+  <body>
+    <div class="outer">
+      <div class="top">
+        <div class="ta">
+           <small>DAILY UI #001</small>
+      <h1>Sign In/Sign Up</h1>
+        </div>
+        <div class="ta" id="r"><small>Hi Everyone ! <br> I take part in the Daily UI Design Challenge, Which offers<br>assignments to improve my design skills.</small></div>
+      
+      </div>
+      <div id="inner">
+        <small>< Home page</small>
+        <h5 style="text-align: center; margin-top:10px;"> <img src="../../images/icon/cart.png" alt=""> PEPPO</h5>
+        <div id="form">
+        <h4 style="text-align: center; margin-bottom:10px;">Welcom Back !</h4>
+        We missed you! Please enter your details: <br><br>
+        <form action="">
+          Email <br>
+          <input type="email" placeholder="Enter your Email" class="t"><br>
+          Password <br>
+          <input type="Password" placeholder="Enter Password" class="t"><br>
+          <input type="checkbox" id="c"> <small>Remember me</small><a href="#" style="margin-left:180px;">Forgot Password?</a>
+          <br>
+          <input id="btn" type="submit" value="Sign in" class="t"><br>
+          <button class="t" ><img src="../../images/icon/google.png" alt="" style="width:25px; height:25px;  position:absolute; left:110px;"> Sign in with google</button>
+        </form>
+        <small>Don't have an account? <a href="#">Sign up</a></small>
+        </div>
+      </div>
+    </div>
+
+  </body>
+</html>
